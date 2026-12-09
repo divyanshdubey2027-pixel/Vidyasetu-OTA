@@ -1,0 +1,1 @@
+Upload the updated VidyaSetu ZIP into this folder using GitHub's Add file → Upload files option. This branch is only for transferring the source ZIP; it is separate from the OTA release bundles on main.
