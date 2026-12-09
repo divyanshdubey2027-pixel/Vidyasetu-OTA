@@ -1,0 +1,1 @@
+VidyaSetu manual OTA mode: CapacitorUpdater autoUpdate=false; latest GitHub Release ZIP is downloaded and applied with CapacitorUpdater.set().

@@ -1,0 +1,22 @@
+{
+  "name": "vidyasetu-student-android",
+  "version": "3.1.0",
+  "private": true,
+  "description": "VidyaSetu Student standalone Android application",
+  "scripts": {
+    "cap:sync": "cap sync android",
+    "android:build": "cap sync android && cd android && ./gradlew assembleDebug",
+    "build:ota": "esbuild ota-entry.js --bundle --platform=browser --format=iife --outfile=www/vendor/ota.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capgo/capacitor-updater": "lts-v7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "esbuild": "^0.25.0",
+    "@capacitor/assets": "^4.0.0",
+    "sharp": "^0.34.5"
+  }
+}
